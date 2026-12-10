@@ -1,0 +1,21 @@
+# Cloudflare Workers config for the Taste API (server/worker.ts). NOT deployed yet.
+# Steps are in docs/DEV-NOTES.md, "Hosting the API". In short:
+#   npx wrangler login
+#   npx wrangler secret put PINTEREST_APP_ID
+#   npx wrangler secret put PINTEREST_APP_SECRET
+#   npx wrangler secret put SESSION_SECRET
+#   npx wrangler deploy
+name = "taste-api"
+main = "server/worker.ts"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[vars]
+# Replace <your-subdomain> with your workers.dev subdomain after the first deploy,
+# then register exactly this URL as a redirect URI on the Pinterest app.
+PINTEREST_REDIRECT_URI = "https://taste-api.<your-subdomain>.workers.dev/api/auth/callback"
+# production = api.pinterest.com, sandbox = api-sandbox.pinterest.com
+PINTEREST_ENV = "production"
+# The GitHub Pages site is allowed to call this API and to receive users after sign-in.
+APP_ORIGINS = "https://taste.starryshen.com"
+APP_URL = "https://taste.starryshen.com/app/"

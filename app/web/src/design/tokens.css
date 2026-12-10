@@ -1,0 +1,55 @@
+/* Taste design tokens (Designer, v1, 10 Dec 2026). Import this; don't retype values.
+   Fonts: copy design/brand/fonts/ into the build and keep the OFL licence files next to them. */
+@font-face{font-family:"Optician Sans";src:url("./brand/fonts/Optician-Sans.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("./brand/fonts/InstrumentSans[wdth,wght].ttf") format("truetype");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("./brand/fonts/InstrumentSans-Italic[wdth,wght].ttf") format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
+
+:root{
+  /* colour */
+  --st-white:#F5F5F5;      /* Chart White: base */
+  --st-black:#000000;      /* Optotype Black: text, chart letters, rims */
+  --st-one:#D4D4D4;        /* Lens One: option 1, primary fills (never text on white) */
+  --st-two:#A3A3A3;        /* Lens Two: option 2, secondary fills */
+  --st-graphite:#262626;       /* deep surfaces */
+  --st-frame:#D4D4D4;      /* rims and dividers, sparingly */
+  --st-paper:#FFFFFF;      /* raised surfaces (drill card, sheets) */
+  --st-focus:#000000;      /* focus ring: 3px solid black, 3px offset */
+
+  /* type families */
+  --st-chart:"Optician Sans",system-ui,sans-serif;   /* chart rows, verdicts, big numbers; uppercase only */
+  --st-text:"Instrument Sans",system-ui,sans-serif;  /* everything you read */
+
+  /* chart rows (display). Each step is about 0.7x; letter-spacing .06em; line-height 1 */
+  --st-row-1:160px; --st-row-2:112px; --st-row-3:80px; --st-row-4:56px; --st-row-5:40px; --st-row-6:28px;
+  /* text */
+  --st-body:17px/26px var(--st-text);
+  --st-ui:15px/22px var(--st-text);
+  --st-small:13px/18px var(--st-text);
+  --st-title:28px/36px var(--st-text);   /* weight 600 */
+
+  /* space: 4px base */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:72px; --s9:112px;
+
+  /* shape: radius follows hierarchy (not one radius for everything) */
+  --r-sheet:28px;  /* drill card, modal sheets */
+  --r-option:18px; /* the two lens-framed options */
+  --r-art:8px;     /* images inside options */
+  --r-pill:999px;  /* buttons, chips */
+  --rim:3px;       /* lens rim / option border */
+}
+
+/* chart row helper */
+.st-row{font-family:var(--st-chart);text-transform:uppercase;letter-spacing:.06em;line-height:1;text-align:center}
+
+/* the one orchestrated motion: chart rows come into focus on first load */
+@keyframes st-focus{from{filter:blur(10px);opacity:.35}to{filter:blur(0);opacity:1}}
+.st-focus-in{animation:st-focus .7s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.st-focus-in{animation:none}}
+
+/* buttons */
+.st-btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 26px;border-radius:var(--r-pill);
+  font:600 16px/1 var(--st-text);border:2px solid var(--st-black);background:transparent;color:var(--st-black);cursor:pointer;text-decoration:none}
+.st-btn--primary{background:var(--st-black);color:#fff}
+.st-btn--one{background:var(--st-one)}
+.st-btn--two{background:var(--st-two)}
+.st-btn:focus-visible{outline:3px solid var(--st-focus);outline-offset:3px}
