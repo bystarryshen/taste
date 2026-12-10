@@ -1,0 +1,40 @@
+/* Taste website: shared styles for landing, privacy and terms.
+   Tokens come from assets/design/tokens.css (synced from design/tokens.css at build). */
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;background:var(--st-white);color:var(--st-black);font:var(--st-body);font-weight:450;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--st-focus);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:88px;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.brand .wm{font-family:var(--st-chart);font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+.lenses{display:inline-flex;gap:var(--g,4px)}
+.lens{width:var(--d,26px);height:var(--d,26px);border-radius:50%;border:var(--rw,2.5px) solid #000}
+.lens.one{background:var(--st-one)}.lens.two{background:var(--st-two)}
+.top .st-btn{height:44px;padding:0 20px;font-size:15px}
+.doc{max-width:66ch;padding:40px 0 112px}
+.doc .row{font-family:var(--st-chart);text-transform:uppercase;letter-spacing:.06em;line-height:1;font-size:clamp(34px,8vw,var(--st-row-4));margin:24px 0 16px}
+.doc .updated{font:var(--st-small);margin:0 0 40px}
+.doc h2{font:var(--st-title);font-weight:600;margin:48px 0 12px}
+.doc h3{font:600 19px/26px var(--st-text);margin:32px 0 8px}
+.doc p,.doc li{margin:0 0 16px}
+.doc ul{padding-left:22px}
+footer{background:var(--st-graphite);color:#fff;padding:56px 0 64px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+footer nav{display:flex;gap:28px;font:var(--st-ui)}
+footer nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+footer nav a:hover{text-decoration:underline}
+footer .made{font:var(--st-small);opacity:.8;width:100%;margin:0}
+@media (max-width:520px){.wrap{padding:0 22px}.top .st-btn{display:none}}
+.doc a{word-break:break-word}
+.doc code{font:15px/1 var(--st-text);background:var(--st-paper);border:1px solid var(--st-frame);border-radius:6px;padding:1px 6px}
+.doc strong{font-weight:600}
+.doc .table{overflow-x:auto;margin:0 0 24px;border:1px solid var(--st-frame);border-radius:14px;background:var(--st-paper)}
+.doc table{border-collapse:collapse;width:100%;font:var(--st-ui)}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid var(--st-frame)}
+.doc th{font-weight:600}
+.doc tr:last-child td{border-bottom:0}
+.doc ol,.doc ul{padding-left:24px}
+.doc li>ul,.doc li>ol{margin-top:8px}
+mark.todo{background:var(--st-one);padding:0 4px}
+footer .made{line-height:22px}

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="/">
+<!-- Generated from design/mock/landing.html by app/scripts/build-docs.mjs. Edit the mock, not this file. --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taste: a daily eye test for design taste</title>
+<meta name="description" content="Train your eye. Get your taste to 20/20. Ten quick choices a day, then taste studies from your own photos, published to your own Pinterest boards.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/design/tokens.css">
+<style>
+@font-face{font-family:"Instrument Serif";src:url("assets/design/brand/fonts/InstrumentSerif-Regular.ttf")}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--st-white);color:var(--st-black);font:var(--st-body);font-weight:450;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-left:32px;padding-right:32px}
+.lenses{display:inline-flex;gap:var(--g,5px);vertical-align:middle}
+.lens{width:var(--d,24px);height:var(--d,24px);border-radius:50%;border:var(--rw,2px) solid var(--rimc,#000)}
+.lens.one{background:var(--st-one)}.lens.two{background:var(--st-two)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--st-text);border:1.5px solid #000;text-decoration:none;color:#000;background:transparent;cursor:pointer}
+.btn.k{background:#000;color:#fff}.btn.one{background:var(--st-one)}
+.btn:focus-visible,.opt:focus-visible,.lensbtn:focus-visible,summary:focus-visible{outline:3px solid #000;outline-offset:3px}
+.opener{font-family:var(--st-chart);font-weight:400;letter-spacing:.06em;line-height:1;text-transform:uppercase;text-align:center;margin:0;font-size:44px}
+.intro{text-align:center;margin:16px auto 48px;max-width:34em}
+
+.top{display:flex;justify-content:space-between;align-items:center;height:88px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .wm{font-family:var(--st-chart);font-size:19px;letter-spacing:.06em}
+.top .btn{height:42px;padding:0 18px;font-size:15px}
+
+/* hero: a real acuity chart; font sizes follow the Snellen fraction (20/200 to 20/20 is 10:1) */
+.hero{padding-top:40px;padding-bottom:88px}
+.chart{display:grid;grid-template-columns:96px 1fr 96px;align-items:baseline;row-gap:var(--gap,22px);margin:0}
+.chart .l{grid-column:2;text-align:center;font-family:var(--st-chart);font-weight:400;letter-spacing:.07em;line-height:1;text-transform:uppercase;white-space:nowrap;transition:filter .45s ease}
+.chart .n{grid-column:3;text-align:right;font:13px/18px var(--st-text);font-variant-numeric:tabular-nums}
+.a200{font-size:min(168px,13.5vw)}.a100{font-size:min(84px,6.75vw)}.a50{font-size:min(42px,3.4vw)}.a40{font-size:min(34px,2.7vw)}.a20{font-size:max(17px,1.35vw)}
+.blur1{filter:blur(var(--b1,2.2px))}.blur2{filter:blur(var(--b2,3px))}.blur3{filter:blur(var(--b3,3.8px))}
+.hero[data-lens="1"]{--b1:1px;--b2:1.4px;--b3:1.8px}.hero[data-lens="2"]{--b1:0px;--b2:0px;--b3:0px}
+.phoropter{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:44px}
+.lensbtn{flex:none;width:64px;height:64px;border-radius:50%;border:2px solid #000;display:grid;place-items:center;font-family:var(--st-chart);font-size:26px;cursor:pointer;color:#000;padding:0}
+.lensbtn.one{background:var(--st-one)}.lensbtn.two{background:var(--st-two)}
+.lensbtn[aria-pressed="true"]{box-shadow:0 0 0 4px var(--st-white),0 0 0 6px #000}
+.phoropter p{margin:0;min-width:0;font:15px/22px var(--st-text);width:15em;text-align:center}
+.hero .lede{max-width:31em;margin:40px auto 0;text-align:center;font-size:19px;line-height:29px}
+.hero .ctas{display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.chart .l{transition:none}}
+
+/* live pair */
+.demo{padding:104px 0 112px;background:#fff;border-top:1px solid var(--st-frame);border-bottom:1px solid var(--st-frame)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,420px));gap:32px;justify-content:center}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;display:block;border:1.5px solid #000;border-radius:16px;padding:12px;transition:transform .15s ease}
+.opt.one,.opt.two{background:#fff}
+.opt:hover{transform:translateY(-2px)}
+.opt .artwrap{border-radius:6px;overflow:hidden;aspect-ratio:4/5;position:relative;background:#fff}
+.opt .lab{display:flex;align-items:center;gap:10px;padding:12px 2px 2px;font:600 16px/1 var(--st-text)}
+.opt .lab b{width:40px;height:40px;border-radius:50%;border:1.5px solid #000;display:grid;place-items:center}
+.opt.one .lab b{background:var(--st-one)}.opt.two .lab b{background:var(--st-two)}
+.opt .lab b{margin-left:auto;font-family:var(--st-chart);font-weight:400;font-size:26px}
+.hint{text-align:center;font:var(--st-small);margin:20px 0 0}
+.verdict{max-width:620px;margin:40px auto 0;text-align:center;display:none}
+.verdict.show{display:block}
+.chip{display:inline-block;font-family:var(--st-chart);font-size:36px;letter-spacing:.07em;padding:10px 18px 7px;border-radius:10px;border:1.5px solid #000}
+.verdict .you{font:var(--st-small);margin:14px 0 4px}
+.verdict h3{font:600 26px/32px var(--st-text);margin:0 0 8px}
+.verdict p.why{margin:0 auto 22px;max-width:48ch}
+
+/* rx: how it works */
+.rx{background:var(--st-graphite);padding:112px 0}
+.slip{max-width:760px;margin:0 auto;background:#fff;border-radius:6px;padding:44px 52px 40px}
+.slip .head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.5px solid #000;padding-bottom:18px}
+.slip .rxmark{font-family:var(--st-chart);font-size:72px;line-height:.8;margin:0;font-weight:400}
+.slip .who{font:var(--st-small);text-align:right}
+.slip ol{list-style:none;margin:0;padding:0}
+.slip li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--st-frame);align-items:baseline}
+.slip li .dose{font-family:var(--st-chart);font-size:15px;letter-spacing:.06em}
+.slip li .inst{font:500 21px/29px var(--st-text)}
+.slip li .inst small{display:block;font:var(--st-ui);font-weight:450;margin-top:4px;color:#3B3F46}
+.slip .foot{display:flex;justify-content:space-between;align-items:center;padding-top:22px;font:var(--st-small)}
+.slip .sig{display:flex;align-items:center;gap:10px;font-family:var(--st-chart);font-size:15px;letter-spacing:.06em}
+
+/* sample study */
+.sample{padding-top:112px;padding-bottom:104px}
+.samplerow{display:grid;grid-template-columns:440px 1fr;gap:80px;align-items:center}
+.samplerow img{width:100%;aspect-ratio:2/3;display:block;outline:1px solid var(--st-frame)}
+.reads{list-style:none;margin:28px 0 0;padding:0;border-top:1.5px solid #000}
+.reads li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--st-frame);align-items:baseline}
+.reads .k{font-family:var(--st-chart);font-size:14px;letter-spacing:.08em}
+.samplerow h2{font:600 34px/42px var(--st-text);margin:0;max-width:16em;letter-spacing:-.01em}
+
+/* pinterest in plain words */
+.yours{padding-top:24px;padding-bottom:96px}
+.dowe{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid #000}
+.dowe>div{padding:28px 32px 8px 0}.dowe>div+div{padding-left:32px;border-left:1px solid var(--st-frame)}
+.dowe h3{font:600 20px/26px var(--st-text);margin:0 0 14px}
+.dowe ul{margin:0;padding:0;list-style:none}
+.dowe li{padding:12px 0;border-top:1px solid var(--st-frame);max-width:38em}
+
+/* faq */
+.faq{padding-top:24px;padding-bottom:112px}
+.qs{max-width:760px;margin:40px auto 0;border-top:1.5px solid #000}
+.qs details{border-bottom:1px solid var(--st-frame);padding:18px 0}
+.qs summary{font:600 19px/26px var(--st-text);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.qs summary::-webkit-details-marker{display:none}
+.qs summary::after{content:"+";font:400 24px/26px var(--st-text)}
+.qs details[open] summary::after{content:"\2013"}
+.qs p{margin:10px 0 0;max-width:60ch}
+
+/* duochrome close */
+.duo{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid #000;border-bottom:1.5px solid #000}
+.duo>div{display:flex;flex-direction:column;align-items:center;padding:88px 24px 60px}
+.duo .one{background:var(--st-one)}.duo .two{background:var(--st-two)}
+.duo .big{font-family:var(--st-chart);font-size:min(120px,11vw);letter-spacing:.07em;line-height:1}
+.duo .cap{font:var(--st-small);margin-top:12px}
+.closer{text-align:center;padding-top:64px;padding-bottom:80px}
+.closer h2{font-family:var(--st-chart);font-weight:400;font-size:min(30px,5.4vw);letter-spacing:.06em;line-height:1.3;margin:0 auto 28px;max-width:24em;text-transform:uppercase}
+
+footer{background:var(--st-graphite);color:#fff;padding:48px 0 56px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+footer .lens{--rimc:var(--st-graphite)}
+footer nav{display:flex;gap:28px;font:var(--st-ui)}
+footer nav a{text-decoration:none}footer nav a:hover{text-decoration:underline}
+footer .made{font:var(--st-small);opacity:.8;width:100%;margin:0}
+
+@media (max-width:900px){
+  .wrap{padding-left:22px;padding-right:22px}
+  .chart{grid-template-columns:0 1fr 52px;--gap:14px}
+  .a200{font-size:15vw}.a100{font-size:7.5vw}.a50{font-size:3.75vw}.a40{font-size:3vw}.a20{font-size:12px}
+  .hero .lede{text-align:left}.hero .ctas{justify-content:flex-start}
+  .demo,.rx{padding:72px 0}.sample{padding-top:72px;padding-bottom:64px}.opener{font-size:30px}
+  .pair{grid-template-columns:1fr 1fr;gap:12px}.opt{padding:7px;border-radius:12px}.opt .lab{font-size:14px}.opt .lab b{font-size:20px}
+  .slip{padding:28px 22px}.slip li{grid-template-columns:1fr;gap:6px}.slip .rxmark{font-size:52px}
+  .samplerow{grid-template-columns:1fr;gap:36px}.samplerow img{max-width:420px}
+  .dowe{grid-template-columns:1fr}.dowe>div+div{padding-left:0;border-left:0}
+  .duo>div{padding:56px 12px 40px}
+}
+</style></head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="./" aria-label="Taste home"><span class="lenses" aria-hidden="true"><span class="lens one"></span><span class="lens two"></span></span><span class="wm">TASTE</span></a>
+  <a class="btn k" href="app/">Open the app</a>
+</header>
+
+<main>
+<section class="hero wrap" id="hero" aria-labelledby="h1">
+  <h1 id="h1" class="chart" aria-label="Taste. Train your eye. One or two. Get to 20/20.">
+    <span class="l a200 st-focus-in">Taste</span><span class="n">20/200</span>
+    <span class="l a50 blur1">Train your eye</span><span class="n">20/70</span>
+    <span class="l a40 blur2">One or two</span><span class="n">20/40</span>
+    <span class="l a20 blur3">Get to 20/20</span><span class="n">20/20</span>
+  </h1>
+  <div class="phoropter" role="group" aria-label="Try a lens">
+    <button class="lensbtn one" data-lens="1" aria-pressed="false" aria-label="Lens one">1</button>
+    <p id="ph">Can't read the bottom lines? Try a lens. Which is clearer?</p>
+    <button class="lensbtn two" data-lens="2" aria-pressed="false" aria-label="Lens two">2</button>
+  </div>
+  <p class="lede">Taste is a daily eye test for design taste. Pick the stronger of two layouts, see exactly why, then make taste studies from your own photos and publish them to your own Pinterest boards.</p>
+  <div class="ctas"><a class="btn one" href="app/">Take today's test</a><a class="btn" href="#how">How it works</a></div>
+</section>
+
+<section class="demo" aria-labelledby="demo-h">
+  <div class="wrap">
+    <h2 class="opener" id="demo-h">One or two</h2>
+    <p class="intro">This is one of today's ten pairs. The two differ in exactly one thing. Click the stronger layout.</p>
+    <div class="pair">
+      <button class="opt one" data-c="1"><div class="artwrap" id="a1"></div><span class="lab">One<b>1</b></span></button>
+      <button class="opt two" data-c="2"><div class="artwrap" id="a2"></div><span class="lab">Two<b>2</b></span></button>
+    </div>
+    <p class="hint">On a keyboard, press 1 or 2.</p>
+    <div class="verdict" id="verdict" aria-live="polite">
+      <span class="chip" id="vv">ONE</span>
+      <p class="you" id="vyou"></p>
+      <h3 id="vp"></h3>
+      <p class="why" id="vwhy"></p>
+      <button class="btn" id="again">Try another pair</button>
+    </div>
+  </div>
+</section>
+
+<section class="rx" id="how" aria-labelledby="rx-h">
+  <div class="wrap">
+    <div class="slip">
+      <div class="head"><h2 class="rxmark" id="rx-h" aria-label="How it works">RX</h2><span class="who">For: your eye<br>Until: 20/20</span></div>
+      <ol>
+        <li><span class="dose">DAILY</span><span class="inst">Take ten pairs.<small>About three minutes. Pick the stronger layout each time.</small></span></li>
+        <li><span class="dose">AFTER EACH</span><span class="inst">Read the why.<small>Every answer names the principle and points at the exact difference. Your acuity climbs from 20/200.</small></span></li>
+        <li><span class="dose">WHEN YOU SEE IT</span><span class="inst">Make a taste study.<small>Bring a photo you took or a design you made. Frame it, sample its palette, write three notes on what works.</small></span></li>
+        <li><span class="dose">THEN</span><span class="inst">Publish it to your board.<small>One click turns your study into a Pin on your own Pinterest board, a record of how your eye changes.</small></span></li>
+      </ol>
+      <div class="foot"><span>Refills: unlimited. Free.</span><span class="sig"><span class="lenses" aria-hidden="true" style="--d:16px;--rw:1.5px;--g:3px"><span class="lens one"></span><span class="lens two"></span></span>TASTE</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sample wrap" aria-labelledby="sample-h">
+  <div class="samplerow">
+    <img src="assets/sample-study.jpg" alt="A taste study card: an overhead photo of a turquoise pool and an orange striped umbrella, with numbered markers where five colours were sampled, a test strip showing pool blue covers half the image, and three notes about the umbrella becoming a circle.">
+    <div>
+      <h2 id="sample-h">A study reads your photo like an eye test.</h2>
+      <ul class="reads">
+        <li><span class="k">MARKERS</span><span>Numbered points show exactly where each colour was sampled.</span></li>
+        <li><span class="k">STRIP</span><span>Each colour is sized by how much of the image it covers.</span></li>
+        <li><span class="k">NOTES</span><span>Three lines in your words on what works. Writing it down is what trains the eye.</span></li>
+        <li><span class="k">NO. 012</span><span>Every study is numbered, so your board becomes a series you can look back on.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="yours wrap" id="pinterest" aria-labelledby="yours-h">
+  <h2 class="opener" id="yours-h">Pinterest, in plain words</h2>
+  <p class="intro">Taste uses Pinterest for one thing: publishing the studies you make to your own board, and showing them back to you.</p>
+  <div class="dowe">
+    <div><h3>What we do</h3><ul>
+      <li>Connect through Pinterest's own consent screen, only when you tap "Connect Pinterest".</li>
+      <li>List your boards, fresh each time, so you can choose one. "Taste Studies" is the default.</li>
+      <li>Publish one Pin per click: your study card, with a title, description and alt text you can edit.</li>
+      <li>Show the studies on your Taste Studies board, fetched live each time you look.</li>
+    </ul></div>
+    <div><h3>What we never do</h3><ul>
+      <li>Read other people's Pins, or search Pinterest.</li>
+      <li>Keep anything Pinterest sends back.</li>
+      <li>Publish automatically, in bulk or on a schedule.</li>
+      <li>Reward publishing. Your acuity and streak come from the test, nothing else.</li>
+      <li>Use anything from Pinterest to train or improve AI.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="faq wrap" aria-labelledby="faq-h">
+  <h2 class="opener" id="faq-h">Questions</h2>
+  <div class="qs">
+    <details open><summary>Is it free?</summary><p>Yes. The daily test, the studio and publishing are free. There's no account or sign-up.</p></details>
+    <details><summary>Do I need Pinterest?</summary><p>No. The test and the studio work without it. Connect Pinterest only if you want to publish studies to your board.</p></details>
+    <details><summary>Where is my progress kept?</summary><p>On your device. Your test answers and studies never leave it unless you publish a study. You can delete everything from the You tab.</p></details>
+    <details><summary>Can I use any image?</summary><p>Use a photo you took or a design you made. You confirm you have the right to publish it before you start.</p></details>
+    <details><summary>Who is it for?</summary><p>Designers, students and anyone who saves inspiration but wants to understand why they like it. You need to be 13 or older.</p></details>
+  </div>
+</section>
+
+<section aria-labelledby="close-h">
+  <div class="duo" aria-hidden="true"><div class="one"><span class="big">ONE</span><span class="cap">Lens one</span></div><div class="two"><span class="big">TWO</span><span class="cap">Lens two</span></div></div>
+  <div class="closer wrap"><h2 id="close-h">Ten pairs. Three minutes. Everyone starts at 20/200.</h2><a class="btn k" href="app/">Take today's test</a></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="brand" href="./"><span class="lenses" aria-hidden="true"><span class="lens one"></span><span class="lens two"></span></span><span class="wm">TASTE</span></a>
+  <nav aria-label="Footer"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="mailto:ss@starryshen.com">Contact</a></nav>
+  <p class="made">Made by Starry Shen. Taste is not affiliated with or endorsed by Pinterest.</p>
+</div></footer>
+
+<script>
+const hero=document.getElementById('hero'),ph=document.getElementById('ph');
+document.querySelectorAll('.lensbtn').forEach(b=>b.addEventListener('click',()=>{hero.dataset.lens=b.dataset.lens;
+  document.querySelectorAll('.lensbtn').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  ph.textContent=b.dataset.lens==='2'?'Two. Clearer, right? That’s the whole idea.':'Better? Now try two.';}));
+const FAM={text:'"Instrument Sans"',serif:'"Instrument Serif"',chart:'"Optician Sans"'};
+function render(opt,host){host.style.background=opt.bg;const S=host.clientWidth/400;
+  const st=document.createElement('div');Object.assign(st.style,{position:'absolute',left:0,top:0,width:'400px',height:'500px',transform:`scale(${S})`,transformOrigin:'0 0'});
+  for(const e of opt.els){const d=document.createElement('div');d.style.position='absolute';d.style.whiteSpace='pre-wrap';
+    if(e.t==='rect')Object.assign(d.style,{left:e.x+'px',top:e.y+'px',width:e.w+'px',height:e.h+'px',background:e.fill,borderRadius:(e.r||0)+'px'});
+    else if(e.t==='img')Object.assign(d.style,{left:e.x+'px',top:e.y+'px',width:e.w+'px',height:e.h+'px',backgroundImage:`url(app/${e.src})`,backgroundSize:`auto ${(e.zoom||1)*100}%`,backgroundPosition:`${e.posX}% ${e.posY}%`,backgroundRepeat:'no-repeat'});
+    else{d.textContent=e.family==='chart'?e.text.toUpperCase():e.text;Object.assign(d.style,{left:e.x+'px',top:e.y+'px',width:e.w+'px',fontFamily:FAM[e.family],fontSize:e.size+'px',lineHeight:e.lh+'px',fontWeight:e.weight,color:e.color,textAlign:e.align||'left',letterSpacing:(e.tracking||0)+'em'});}
+    st.appendChild(d);}host.replaceChildren(st);}
+let pairs=[],i=0;
+function show(){const p=pairs[i%pairs.length];render(p.options[0],document.getElementById('a1'));render(p.options[1],document.getElementById('a2'));document.getElementById('verdict').classList.remove('show');}
+function choose(c){const p=pairs[i%pairs.length];const v=document.getElementById('vv');
+  v.textContent=p.better===1?'ONE':'TWO';v.style.background=p.better===1?'var(--st-one)':'var(--st-two)';
+  document.getElementById('vyou').textContent=`You picked ${c===1?'one':'two'}.`+(c===p.better?' Your eye was right.':` The stronger one is ${p.better===1?'one':'two'}.`);
+  document.getElementById('vp').textContent=p.principle;document.getElementById('vwhy').textContent=p.why;document.getElementById('verdict').classList.add('show');}
+document.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>choose(+b.dataset.c)));
+document.getElementById('again').addEventListener('click',()=>{i++;show();});
+addEventListener('keydown',e=>{if(e.key==='1'||e.key==='2')choose(+e.key);});
+fetch('assets/pairs.json').then(r=>r.json()).then(j=>{pairs=j.pairs;i=pairs.findIndex(p=>p.id==='alignment-edge');document.fonts.ready.then(show);});
+addEventListener('resize',()=>pairs.length&&show());
+</script>
+</body></html>

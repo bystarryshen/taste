@@ -1,0 +1,1294 @@
+{
+ "schema": "Taste drill pairs v1. Artboard 400x500 (4:5), origin top-left, units px. Elements draw in order. rect: x,y,w,h,fill[,r]. text: x,y,w,text,size,lh,weight,family(text|serif|chart),color[,align left|center|right][,italic][,tracking em]. Chart family is always uppercase. img: x,y,w,h,src (relative to design/),posX,posY (0-100 object-position),zoom (>=1). Each option has bg. 'better' is 1 or 2; mix sides. All content is original; never Pinterest images.",
+ "fonts": {
+  "text": "Instrument Sans",
+  "serif": "Instrument Serif",
+  "chart": "Optician Sans"
+ },
+ "pairs": [
+  {
+   "id": "hierarchy-poster",
+   "principle": "Hierarchy",
+   "better": 1,
+   "why": "In one, the title is about three times the size of everything else, so your eye knows where to start: title, then date, then the small print. In two, all three lines are the same size and weight, so nothing leads and you read it like a list.",
+   "options": [
+    {
+     "bg": "#F2EFEA",
+     "els": [
+      {
+       "t": "img",
+       "x": 0,
+       "y": 0,
+       "w": 400,
+       "h": 230,
+       "src": "drills/stairwell-band.jpg",
+       "posX": 50,
+       "posY": 50,
+       "zoom": 1
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 248,
+       "w": 336,
+       "text": "Open\nstudio",
+       "size": 62,
+       "lh": 60,
+       "weight": 700,
+       "family": "text",
+       "color": "#111111"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 380,
+       "w": 336,
+       "text": "Saturday 14 March, 2–6pm",
+       "size": 19,
+       "lh": 26,
+       "weight": 500,
+       "family": "text",
+       "color": "#111111"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 446,
+       "w": 336,
+       "text": "Free entry. 12 Rowe Lane, Fitzroy",
+       "size": 12,
+       "lh": 16,
+       "weight": 450,
+       "family": "text",
+       "color": "#55555A"
+      }
+     ]
+    },
+    {
+     "bg": "#F2EFEA",
+     "els": [
+      {
+       "t": "img",
+       "x": 0,
+       "y": 0,
+       "w": 400,
+       "h": 230,
+       "src": "drills/stairwell-band.jpg",
+       "posX": 50,
+       "posY": 50,
+       "zoom": 1
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 262,
+       "w": 336,
+       "text": "Open studio",
+       "size": 26,
+       "lh": 32,
+       "weight": 600,
+       "family": "text",
+       "color": "#111111"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 318,
+       "w": 336,
+       "text": "Saturday 14 March, 2–6pm",
+       "size": 26,
+       "lh": 32,
+       "weight": 600,
+       "family": "text",
+       "color": "#111111"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 374,
+       "w": 336,
+       "text": "Free entry. 12 Rowe Lane, Fitzroy",
+       "size": 26,
+       "lh": 32,
+       "weight": 600,
+       "family": "text",
+       "color": "#111111"
+      }
+     ]
+    }
+   ],
+   "short": "One size leads, so your eye knows where to start.",
+   "order": [
+    [
+     300,
+     262
+    ],
+    [
+     300,
+     392
+    ],
+    [
+     300,
+     452
+    ]
+   ]
+  },
+  {
+   "id": "proximity-card",
+   "principle": "Spacing",
+   "better": 2,
+   "why": "In two, the title and its date sit close together and a bigger gap separates them from the body, so you read two groups. In one, every gap is the same, so the date floats between title and body and belongs to neither.",
+   "options": [
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "rect",
+       "x": 32,
+       "y": 40,
+       "w": 336,
+       "h": 180,
+       "fill": "#E7D9C4"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 256,
+       "w": 336,
+       "text": "Glaze tests, round four",
+       "size": 26,
+       "lh": 32,
+       "weight": 650,
+       "family": "text",
+       "color": "#1A1A1A"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 318,
+       "w": 336,
+       "text": "12 March",
+       "size": 15,
+       "lh": 20,
+       "weight": 500,
+       "family": "text",
+       "color": "#6A6A70"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 368,
+       "w": 336,
+       "text": "Six tiles, one kiln, and the copper finally behaved. Notes on what changed.",
+       "size": 15,
+       "lh": 22,
+       "weight": 450,
+       "family": "text",
+       "color": "#1A1A1A"
+      }
+     ]
+    },
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "rect",
+       "x": 32,
+       "y": 40,
+       "w": 336,
+       "h": 180,
+       "fill": "#E7D9C4"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 252,
+       "w": 336,
+       "text": "Glaze tests, round four",
+       "size": 26,
+       "lh": 32,
+       "weight": 650,
+       "family": "text",
+       "color": "#1A1A1A"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 288,
+       "w": 336,
+       "text": "12 March",
+       "size": 15,
+       "lh": 20,
+       "weight": 500,
+       "family": "text",
+       "color": "#6A6A70"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 344,
+       "w": 336,
+       "text": "Six tiles, one kiln, and the copper finally behaved. Notes on what changed.",
+       "size": 15,
+       "lh": 22,
+       "weight": 450,
+       "family": "text",
+       "color": "#1A1A1A"
+      }
+     ]
+    }
+   ],
+   "short": "Close things belong together. Space between groups tells you what's what.",
+   "order": [
+    [
+     200,
+     130
+    ],
+    [
+     352,
+     266
+    ],
+    [
+     232,
+     396
+    ]
+   ]
+  },
+  {
+   "id": "alignment-edge",
+   "principle": "Alignment",
+   "better": 1,
+   "why": "In one, the image, heading, text and button all hang from the same left edge, which draws a strong invisible line. In two, each block picks its own alignment, so the page has no edge to hold on to.",
+   "options": [
+    {
+     "bg": "#EEF1F4",
+     "els": [
+      {
+       "t": "rect",
+       "x": 40,
+       "y": 44,
+       "w": 240,
+       "h": 170,
+       "fill": "#7A8F6B"
+      },
+      {
+       "t": "text",
+       "x": 40,
+       "y": 246,
+       "w": 320,
+       "text": "Field notes",
+       "size": 34,
+       "lh": 40,
+       "weight": 700,
+       "family": "text",
+       "color": "#141414"
+      },
+      {
+       "t": "text",
+       "x": 40,
+       "y": 300,
+       "w": 300,
+       "text": "A weekly letter about plants, light and the small rooms we grow them in.",
+       "size": 15,
+       "lh": 22,
+       "weight": 450,
+       "family": "text",
+       "color": "#141414"
+      },
+      {
+       "t": "rect",
+       "x": 40,
+       "y": 392,
+       "w": 150,
+       "h": 44,
+       "fill": "#141414",
+       "r": 22
+      },
+      {
+       "t": "text",
+       "x": 40,
+       "y": 404,
+       "w": 150,
+       "text": "Subscribe",
+       "size": 15,
+       "lh": 20,
+       "weight": 600,
+       "family": "text",
+       "color": "#FFFFFF",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "bg": "#EEF1F4",
+     "els": [
+      {
+       "t": "rect",
+       "x": 80,
+       "y": 44,
+       "w": 240,
+       "h": 170,
+       "fill": "#7A8F6B"
+      },
+      {
+       "t": "text",
+       "x": 40,
+       "y": 246,
+       "w": 320,
+       "text": "Field notes",
+       "size": 34,
+       "lh": 40,
+       "weight": 700,
+       "family": "text",
+       "color": "#141414",
+       "align": "center"
+      },
+      {
+       "t": "text",
+       "x": 40,
+       "y": 300,
+       "w": 300,
+       "text": "A weekly letter about plants, light and the small rooms we grow them in.",
+       "size": 15,
+       "lh": 22,
+       "weight": 450,
+       "family": "text",
+       "color": "#141414"
+      },
+      {
+       "t": "rect",
+       "x": 214,
+       "y": 392,
+       "w": 150,
+       "h": 44,
+       "fill": "#141414",
+       "r": 22
+      },
+      {
+       "t": "text",
+       "x": 214,
+       "y": 404,
+       "w": 150,
+       "text": "Subscribe",
+       "size": 15,
+       "lh": 20,
+       "weight": 600,
+       "family": "text",
+       "color": "#FFFFFF",
+       "align": "center"
+      }
+     ]
+    }
+   ],
+   "short": "One shared edge makes a page feel built, not dropped."
+  },
+  {
+   "id": "contrast-legibility",
+   "principle": "Contrast",
+   "better": 2,
+   "why": "In two, dark text on a light ground reads at about 13 to 1. In one, pale grey on pale grey looks calm but drops to about 1.5 to 1, so the words blur away, especially on a phone in daylight.",
+   "options": [
+    {
+     "bg": "#E9ECEF",
+     "els": [
+      {
+       "t": "text",
+       "x": 36,
+       "y": 60,
+       "w": 328,
+       "text": "Quiet hours",
+       "size": 44,
+       "lh": 48,
+       "weight": 700,
+       "family": "text",
+       "color": "#B9BEC6"
+      },
+      {
+       "t": "text",
+       "x": 36,
+       "y": 130,
+       "w": 300,
+       "text": "The library is open late on Thursdays. Bring a book, leave a book, stay as long as you like.",
+       "size": 16,
+       "lh": 24,
+       "weight": 450,
+       "family": "text",
+       "color": "#BFC4CB"
+      },
+      {
+       "t": "rect",
+       "x": 36,
+       "y": 300,
+       "w": 328,
+       "h": 160,
+       "fill": "#D5DAE0"
+      }
+     ]
+    },
+    {
+     "bg": "#E9ECEF",
+     "els": [
+      {
+       "t": "text",
+       "x": 36,
+       "y": 60,
+       "w": 328,
+       "text": "Quiet hours",
+       "size": 44,
+       "lh": 48,
+       "weight": 700,
+       "family": "text",
+       "color": "#1C2129"
+      },
+      {
+       "t": "text",
+       "x": 36,
+       "y": 130,
+       "w": 300,
+       "text": "The library is open late on Thursdays. Bring a book, leave a book, stay as long as you like.",
+       "size": 16,
+       "lh": 24,
+       "weight": 450,
+       "family": "text",
+       "color": "#3A414C"
+      },
+      {
+       "t": "rect",
+       "x": 36,
+       "y": 300,
+       "w": 328,
+       "h": 160,
+       "fill": "#D5DAE0"
+      }
+     ]
+    }
+   ],
+   "short": "Calm is fine. Unreadable isn't.",
+   "order": [
+    [
+     352,
+     84
+    ],
+    [
+     352,
+     175
+    ],
+    [
+     200,
+     380
+    ]
+   ]
+  },
+  {
+   "id": "colour-restraint",
+   "principle": "Colour",
+   "better": 1,
+   "why": "In one, a single orange carries the one thing you should notice: the price. In two, five strong colours all shout at once, so none of them means anything.",
+   "options": [
+    {
+     "bg": "#F7F5F0",
+     "els": [
+      {
+       "t": "rect",
+       "x": 32,
+       "y": 36,
+       "w": 336,
+       "h": 220,
+       "fill": "#D9D4CA"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 282,
+       "w": 336,
+       "text": "Linen apron",
+       "size": 30,
+       "lh": 36,
+       "weight": 650,
+       "family": "text",
+       "color": "#1D1D1B"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 324,
+       "w": 336,
+       "text": "Stonewashed, two pockets, adjustable strap.",
+       "size": 15,
+       "lh": 22,
+       "weight": 450,
+       "family": "text",
+       "color": "#4A4A46"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 392,
+       "w": 160,
+       "text": "$68",
+       "size": 34,
+       "lh": 40,
+       "weight": 700,
+       "family": "text",
+       "color": "#E8601C"
+      },
+      {
+       "t": "rect",
+       "x": 228,
+       "y": 390,
+       "w": 140,
+       "h": 44,
+       "fill": "#1D1D1B",
+       "r": 22
+      },
+      {
+       "t": "text",
+       "x": 228,
+       "y": 402,
+       "w": 140,
+       "text": "Add to bag",
+       "size": 15,
+       "lh": 20,
+       "weight": 600,
+       "family": "text",
+       "color": "#FFFFFF",
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "bg": "#FFF2B3",
+     "els": [
+      {
+       "t": "rect",
+       "x": 32,
+       "y": 36,
+       "w": 336,
+       "h": 220,
+       "fill": "#5AC8FA"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 282,
+       "w": 336,
+       "text": "Linen apron",
+       "size": 30,
+       "lh": 36,
+       "weight": 650,
+       "family": "text",
+       "color": "#7B2CBF"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 324,
+       "w": 336,
+       "text": "Stonewashed, two pockets, adjustable strap.",
+       "size": 15,
+       "lh": 22,
+       "weight": 450,
+       "family": "text",
+       "color": "#1F8A70"
+      },
+      {
+       "t": "text",
+       "x": 32,
+       "y": 392,
+       "w": 160,
+       "text": "$68",
+       "size": 34,
+       "lh": 40,
+       "weight": 700,
+       "family": "text",
+       "color": "#E8601C"
+      },
+      {
+       "t": "rect",
+       "x": 228,
+       "y": 390,
+       "w": 140,
+       "h": 44,
+       "fill": "#E83F6F",
+       "r": 22
+      },
+      {
+       "t": "text",
+       "x": 228,
+       "y": 402,
+       "w": 140,
+       "text": "Add to bag",
+       "size": 15,
+       "lh": 20,
+       "weight": 600,
+       "family": "text",
+       "color": "#FFFFFF",
+       "align": "center"
+      }
+     ]
+    }
+   ],
+   "short": "One accent means something. Five mean nothing."
+  },
+  {
+   "id": "type-roles",
+   "principle": "Type pairing",
+   "better": 2,
+   "why": "In two, an expressive serif handles the headline and a plain sans handles reading, so each face has one job. In one, a display face built for big sizes is also used for the paragraph, and at small sizes it becomes hard work.",
+   "options": [
+    {
+     "bg": "#F4F1EC",
+     "els": [
+      {
+       "t": "text",
+       "x": 36,
+       "y": 70,
+       "w": 328,
+       "text": "Slow mornings",
+       "size": 40,
+       "lh": 44,
+       "weight": 400,
+       "family": "chart",
+       "color": "#1E1B18",
+       "tracking": 0.04
+      },
+      {
+       "t": "text",
+       "x": 36,
+       "y": 170,
+       "w": 328,
+       "text": "A small guide to breakfast, light and the ten minutes before the day starts asking for things.",
+       "size": 14,
+       "lh": 22,
+       "weight": 400,
+       "family": "chart",
+       "color": "#1E1B18",
+       "tracking": 0.04
+      },
+      {
+       "t": "rect",
+       "x": 36,
+       "y": 330,
+       "w": 328,
+       "h": 130,
+       "fill": "#C9B79C"
+      }
+     ]
+    },
+    {
+     "bg": "#F4F1EC",
+     "els": [
+      {
+       "t": "text",
+       "x": 36,
+       "y": 64,
+       "w": 328,
+       "text": "Slow mornings",
+       "size": 56,
+       "lh": 58,
+       "weight": 400,
+       "family": "serif",
+       "color": "#1E1B18"
+      },
+      {
+       "t": "text",
+       "x": 36,
+       "y": 170,
+       "w": 300,
+       "text": "A small guide to breakfast, light and the ten minutes before the day starts asking for things.",
+       "size": 16,
+       "lh": 24,
+       "weight": 450,
+       "family": "text",
+       "color": "#1E1B18"
+      },
+      {
+       "t": "rect",
+       "x": 36,
+       "y": 330,
+       "w": 328,
+       "h": 130,
+       "fill": "#C9B79C"
+      }
+     ]
+    }
+   ],
+   "short": "Give each typeface one job.",
+   "order": [
+    [
+     362,
+     92
+    ],
+    [
+     362,
+     215
+    ],
+    [
+     200,
+     395
+    ]
+   ]
+  },
+  {
+   "id": "crop-lead-room",
+   "principle": "Cropping",
+   "better": 1,
+   "why": "In one, the crop keeps the whole sweep of the stair and the rail that follows it, so the eye has a path to climb. In two, the zoom throws the curve away and leaves one diagonal line running out of the corner, so there's nothing left to follow.",
+   "options": [
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "img",
+       "x": 0,
+       "y": 0,
+       "w": 400,
+       "h": 500,
+       "src": "drills/stairwell.jpg",
+       "posX": 30,
+       "posY": 40,
+       "zoom": 1.15
+      }
+     ]
+    },
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "img",
+       "x": 0,
+       "y": 0,
+       "w": 400,
+       "h": 500,
+       "src": "drills/stairwell.jpg",
+       "posX": 95,
+       "posY": 90,
+       "zoom": 1.9
+      }
+     ]
+    }
+   ],
+   "short": "Crop so the movement has somewhere to go."
+  },
+  {
+   "id": "negative-space",
+   "principle": "Space",
+   "better": 2,
+   "why": "In two, the product sits in generous empty space, which makes it look valuable and gives the name room to be read. In one, everything is pushed to the edges to fit more in, and the page feels cramped and cheap.",
+   "options": [
+    {
+     "bg": "#ECE7E1",
+     "els": [
+      {
+       "t": "rect",
+       "x": 8,
+       "y": 8,
+       "w": 384,
+       "h": 300,
+       "fill": "#B5654A"
+      },
+      {
+       "t": "text",
+       "x": 8,
+       "y": 318,
+       "w": 384,
+       "text": "Terracotta no. 3",
+       "size": 38,
+       "lh": 42,
+       "weight": 700,
+       "family": "text",
+       "color": "#201A17"
+      },
+      {
+       "t": "text",
+       "x": 8,
+       "y": 364,
+       "w": 384,
+       "text": "Hand thrown, 24 cm, unglazed outside. Ships in a week. Each one is slightly different.",
+       "size": 15,
+       "lh": 20,
+       "weight": 450,
+       "family": "text",
+       "color": "#201A17"
+      },
+      {
+       "t": "text",
+       "x": 8,
+       "y": 416,
+       "w": 384,
+       "text": "$120 · Free shipping · Gift wrap available · Ask us anything",
+       "size": 14,
+       "lh": 20,
+       "weight": 600,
+       "family": "text",
+       "color": "#201A17"
+      },
+      {
+       "t": "rect",
+       "x": 8,
+       "y": 448,
+       "w": 384,
+       "h": 44,
+       "fill": "#201A17"
+      }
+     ]
+    },
+    {
+     "bg": "#ECE7E1",
+     "els": [
+      {
+       "t": "rect",
+       "x": 110,
+       "y": 80,
+       "w": 180,
+       "h": 220,
+       "fill": "#B5654A",
+       "r": 90
+      },
+      {
+       "t": "text",
+       "x": 60,
+       "y": 350,
+       "w": 280,
+       "text": "Terracotta no. 3",
+       "size": 28,
+       "lh": 34,
+       "weight": 650,
+       "family": "text",
+       "color": "#201A17",
+       "align": "center"
+      },
+      {
+       "t": "text",
+       "x": 60,
+       "y": 392,
+       "w": 280,
+       "text": "$120",
+       "size": 15,
+       "lh": 20,
+       "weight": 450,
+       "family": "text",
+       "color": "#5A524C",
+       "align": "center"
+      }
+     ]
+    }
+   ],
+   "short": "Empty space makes the object look valuable.",
+   "order": [
+    [
+     200,
+     190
+    ],
+    [
+     332,
+     367
+    ],
+    [
+     243,
+     401
+    ]
+   ]
+  },
+  {
+   "id": "focal-point",
+   "principle": "Focal point",
+   "better": 1,
+   "why": "In one, a single giant number is the hero and everything else supports it. In two, the number and the photo are the same size and fight for first look, so the message splits in half.",
+   "options": [
+    {
+     "bg": "#101828",
+     "els": [
+      {
+       "t": "text",
+       "x": 28,
+       "y": 60,
+       "w": 344,
+       "text": "72%",
+       "size": 150,
+       "lh": 150,
+       "weight": 700,
+       "family": "text",
+       "color": "#F5F7FA"
+      },
+      {
+       "t": "text",
+       "x": 34,
+       "y": 230,
+       "w": 300,
+       "text": "of readers finish the first chapter when the opening line is under ten words.",
+       "size": 17,
+       "lh": 25,
+       "weight": 450,
+       "family": "text",
+       "color": "#C8D0DC"
+      },
+      {
+       "t": "rect",
+       "x": 34,
+       "y": 380,
+       "w": 110,
+       "h": 82,
+       "fill": "#3B4A63"
+      }
+     ]
+    },
+    {
+     "bg": "#101828",
+     "els": [
+      {
+       "t": "text",
+       "x": 28,
+       "y": 60,
+       "w": 180,
+       "text": "72%",
+       "size": 72,
+       "lh": 76,
+       "weight": 700,
+       "family": "text",
+       "color": "#F5F7FA"
+      },
+      {
+       "t": "rect",
+       "x": 212,
+       "y": 48,
+       "w": 160,
+       "h": 170,
+       "fill": "#3B4A63"
+      },
+      {
+       "t": "text",
+       "x": 34,
+       "y": 250,
+       "w": 300,
+       "text": "of readers finish the first chapter when the opening line is under ten words.",
+       "size": 17,
+       "lh": 25,
+       "weight": 450,
+       "family": "text",
+       "color": "#C8D0DC"
+      },
+      {
+       "t": "rect",
+       "x": 34,
+       "y": 380,
+       "w": 338,
+       "h": 82,
+       "fill": "#2A364D"
+      }
+     ]
+    }
+   ],
+   "short": "One hero. Everything else supports it.",
+   "order": [
+    [
+     345,
+     135
+    ],
+    [
+     365,
+     262
+    ],
+    [
+     175,
+     421
+    ]
+   ]
+  },
+  {
+   "id": "rhythm-grid",
+   "principle": "Rhythm",
+   "better": 2,
+   "why": "In two, the three tiles share one size and one gap, so the row reads as a set and your eye glides across it. In one, the sizes and gaps drift by a few pixels, which reads as a mistake rather than a choice.",
+   "options": [
+    {
+     "bg": "#FAFAF7",
+     "els": [
+      {
+       "t": "text",
+       "x": 30,
+       "y": 50,
+       "w": 340,
+       "text": "This week's three",
+       "size": 28,
+       "lh": 34,
+       "weight": 650,
+       "family": "text",
+       "color": "#18181B"
+      },
+      {
+       "t": "rect",
+       "x": 30,
+       "y": 120,
+       "w": 104,
+       "h": 140,
+       "fill": "#E3B23C"
+      },
+      {
+       "t": "rect",
+       "x": 146,
+       "y": 128,
+       "w": 96,
+       "h": 132,
+       "fill": "#2E6F95"
+      },
+      {
+       "t": "rect",
+       "x": 262,
+       "y": 120,
+       "w": 110,
+       "h": 146,
+       "fill": "#B24C63"
+      },
+      {
+       "t": "text",
+       "x": 30,
+       "y": 276,
+       "w": 110,
+       "text": "Mustard",
+       "size": 14,
+       "lh": 18,
+       "weight": 500,
+       "family": "text",
+       "color": "#18181B"
+      },
+      {
+       "t": "text",
+       "x": 146,
+       "y": 274,
+       "w": 100,
+       "text": "Harbour",
+       "size": 14,
+       "lh": 18,
+       "weight": 500,
+       "family": "text",
+       "color": "#18181B"
+      },
+      {
+       "t": "text",
+       "x": 262,
+       "y": 282,
+       "w": 110,
+       "text": "Rosehip",
+       "size": 14,
+       "lh": 18,
+       "weight": 500,
+       "family": "text",
+       "color": "#18181B"
+      }
+     ]
+    },
+    {
+     "bg": "#FAFAF7",
+     "els": [
+      {
+       "t": "text",
+       "x": 30,
+       "y": 50,
+       "w": 340,
+       "text": "This week's three",
+       "size": 28,
+       "lh": 34,
+       "weight": 650,
+       "family": "text",
+       "color": "#18181B"
+      },
+      {
+       "t": "rect",
+       "x": 30,
+       "y": 120,
+       "w": 104,
+       "h": 140,
+       "fill": "#E3B23C"
+      },
+      {
+       "t": "rect",
+       "x": 148,
+       "y": 120,
+       "w": 104,
+       "h": 140,
+       "fill": "#2E6F95"
+      },
+      {
+       "t": "rect",
+       "x": 266,
+       "y": 120,
+       "w": 104,
+       "h": 140,
+       "fill": "#B24C63"
+      },
+      {
+       "t": "text",
+       "x": 30,
+       "y": 274,
+       "w": 104,
+       "text": "Mustard",
+       "size": 14,
+       "lh": 18,
+       "weight": 500,
+       "family": "text",
+       "color": "#18181B"
+      },
+      {
+       "t": "text",
+       "x": 148,
+       "y": 274,
+       "w": 104,
+       "text": "Harbour",
+       "size": 14,
+       "lh": 18,
+       "weight": 500,
+       "family": "text",
+       "color": "#18181B"
+      },
+      {
+       "t": "text",
+       "x": 266,
+       "y": 274,
+       "w": 104,
+       "text": "Rosehip",
+       "size": 14,
+       "lh": 18,
+       "weight": 500,
+       "family": "text",
+       "color": "#18181B"
+      }
+     ]
+    }
+   ],
+   "short": "Equal sizes and gaps read as a set."
+  },
+  {
+   "id": "line-length",
+   "principle": "Line length",
+   "better": 1,
+   "why": "In one, lines run about 40 characters with open leading, so your eye finds the next line easily. In two, small text stretches edge to edge at about 90 characters with tight leading, and it's easy to lose your place.",
+   "options": [
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "text",
+       "x": 48,
+       "y": 56,
+       "w": 300,
+       "text": "On noticing",
+       "size": 30,
+       "lh": 36,
+       "weight": 650,
+       "family": "text",
+       "color": "#111111"
+      },
+      {
+       "t": "text",
+       "x": 48,
+       "y": 112,
+       "w": 270,
+       "text": "Taste is mostly attention. Before you decide whether something is good, describe what is actually there: the sizes, the gaps, the one colour doing the work. The judgment gets easier once the looking is honest.",
+       "size": 15,
+       "lh": 24,
+       "weight": 450,
+       "family": "text",
+       "color": "#222222"
+      }
+     ]
+    },
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "text",
+       "x": 14,
+       "y": 56,
+       "w": 372,
+       "text": "On noticing",
+       "size": 30,
+       "lh": 36,
+       "weight": 650,
+       "family": "text",
+       "color": "#111111"
+      },
+      {
+       "t": "text",
+       "x": 14,
+       "y": 112,
+       "w": 372,
+       "text": "Taste is mostly attention. Before you decide whether something is good, describe what is actually there: the sizes, the gaps, the one colour doing the work. The judgment gets easier once the looking is honest.",
+       "size": 11,
+       "lh": 14,
+       "weight": 450,
+       "family": "text",
+       "color": "#222222"
+      }
+     ]
+    }
+   ],
+   "short": "Shorter lines are easier to follow."
+  },
+  {
+   "id": "text-on-image",
+   "principle": "Legibility",
+   "better": 2,
+   "why": "In two, the words sit on the calm wall at the top of the photo, dark on light, so they read cleanly without a box. In one, white words land on a pale stair, and the rail and the stair's edge slice straight through the letters.",
+   "options": [
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "img",
+       "x": 0,
+       "y": 0,
+       "w": 400,
+       "h": 500,
+       "src": "drills/stairwell.jpg",
+       "posX": 50,
+       "posY": 50,
+       "zoom": 1
+      },
+      {
+       "t": "text",
+       "x": 30,
+       "y": 300,
+       "w": 340,
+       "text": "Up is a direction too",
+       "size": 34,
+       "lh": 40,
+       "weight": 700,
+       "family": "text",
+       "color": "#FFFFFF"
+      }
+     ]
+    },
+    {
+     "bg": "#FFFFFF",
+     "els": [
+      {
+       "t": "img",
+       "x": 0,
+       "y": 0,
+       "w": 400,
+       "h": 500,
+       "src": "drills/stairwell.jpg",
+       "posX": 50,
+       "posY": 50,
+       "zoom": 1
+      },
+      {
+       "t": "text",
+       "x": 30,
+       "y": 36,
+       "w": 340,
+       "text": "Up is a direction too",
+       "size": 34,
+       "lh": 40,
+       "weight": 700,
+       "family": "text",
+       "color": "#1B2430"
+      }
+     ]
+    }
+   ],
+   "short": "Put words where the photo is quiet."
+  }
+ ]
+}
